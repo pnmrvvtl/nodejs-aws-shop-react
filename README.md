@@ -1,3 +1,17 @@
+## Deployment
+
+- **CloudFront URL:** d2mj199qwf9cum.cloudfront.net 
+- **S3 Bucket:** infrastack-spabucket48e1059f-oi7f5twqkpu2.s3.eu-central-1.amazonaws.com
+
+### Deploy
+```bash
+npm run deploy
+```
+### Destroy
+```
+npm run destroy
+```
+
 # React-shop-cloudfront
 
 This is frontend starter project for nodejs-aws mentoring program. It uses the following technologies:
