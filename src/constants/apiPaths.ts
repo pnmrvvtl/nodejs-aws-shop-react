@@ -1,5 +1,5 @@
 const API_PATHS = {
-  product: "https://r9rcu7ik4b.execute-api.eu-central-1.amazonaws.com/prod/",
+  product: "https://r9rcu7ik4b.execute-api.eu-central-1.amazonaws.com/prod",
   order: "https://.execute-api.eu-west-1.amazonaws.com/dev",
   import: "https://.execute-api.eu-west-1.amazonaws.com/dev",
   bff: "https://.execute-api.eu-west-1.amazonaws.com/dev",

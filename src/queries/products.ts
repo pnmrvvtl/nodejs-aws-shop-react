@@ -48,10 +48,11 @@ export function useRemoveProductCache() {
 
 export function useUpsertAvailableProduct() {
   return useMutation((values: AvailableProduct) =>
-    axios.put<AvailableProduct>(`${API_PATHS.bff}/product`, values, {
-      headers: {
-        Authorization: `Basic ${localStorage.getItem("authorization_token")}`,
-      },
+    axios.post<AvailableProduct>(`${API_PATHS.product}/products`, {
+      title: values.title,
+      description: values.description,
+      price: Number(values.price),
+      count: Number(values.count),
     })
   );
 }
