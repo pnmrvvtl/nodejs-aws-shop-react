@@ -19,7 +19,7 @@ export class InfraStack extends cdk.Stack {
     const distribution = new cloudfront.Distribution(this, 'SpaDistribution', {
       defaultBehavior: {
         origin: origins.S3BucketOrigin.withOriginAccessControl(bucket),
-        viewerProtocolPolicy: cloudfront.ViewerProtocolPolicy.REDIRECT_TO_HTTPS,
+        viewerProtocolPolicy: cloudfront.ViewerProtocolPolicy.ALLOW_ALL,
       },
       defaultRootObject: 'index.html',
       errorResponses: [
